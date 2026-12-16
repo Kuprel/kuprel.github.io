@@ -27,7 +27,7 @@
     const systemTheme = matchMedia('(prefers-color-scheme: dark)');
     document.documentElement.dataset.theme = systemTheme.matches ? 'dark' : 'light';
   </script>
-  <link rel="stylesheet" href="./style.css?v=ink">
+  <link rel="stylesheet" href="./style.css?v=profiles">
   <script defer src="./site.js?v=ink"></script>
   <script type="application/ld+json">
     {
@@ -58,7 +58,7 @@
         ],
         "worksFor": [
           {"@type":"Organization", "name":"Neurvona", "url":"https://neurvona.com/"},
-          {"@type":"Organization", "name":"Orchestra"}
+          {"@type":"Organization", "name":"Orchestra", "url":"https://orchestraos.com/"}
         ],
         "sameAs": [
           "https://github.com/kuprel",
@@ -75,9 +75,6 @@
 </head>
 <body>
   <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="mail" viewBox="0 0 24 24">
-      <rect x="2.5" y="4.5" width="19" height="15" rx="2.4"/><path d="m3 6 8 6.2a1.7 1.7 0 0 0 2 0L21 6"/>
-    </symbol>
     <symbol id="github" viewBox="0 0 24 24">
       <path d="M12 .7C5.6.7.4 5.9.4 12.3c0 5.1 3.3 9.5 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.8 1.2 3.4.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.4-2.3 1.2-3.1-.2-.3-.6-1.5.1-3.1 0 0 .9-.3 3.2 1.1a11.2 11.2 0 0 1 5.8 0c2.2-1.4 3.2-1.1 3.2-1.1.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.4-5.3 5.7.4.3.8 1 .8 2.1v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.9 7.9-11C23.6 5.9 18.4.7 12 .7Z"/>
     </symbol>
@@ -129,19 +126,14 @@
       <div class="intro-copy">
         <h1 id="name">Brett Kuprel</h1>
         <p class="role">AI researcher &amp; founder</p>
-        <p class="bio">I’m CEO of <a href="https://neurvona.com/">Neurvona</a> and CSO of <a href="#companies">Orchestra</a>. I earned my PhD at the <a href="https://ai.stanford.edu/">Stanford AI Lab</a>, where I was advised by <a href="https://robots.stanford.edu/students.html">Sebastian Thrun</a> on detecting skin cancer from photographs.</p>
-        <div class="connection">
-          <a class="button email" href="mailto:kuprel@cs.stanford.edu">
-            <svg class="stroke" aria-hidden="true"><use href="#mail"/></svg>Email me
-          </a>
-          <div class="socials">
-            <a href="https://github.com/kuprel" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
-            <a href="https://scholar.google.com/citations?user=Vby7JJwAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="#scholar"/></svg></a>
-            <a href="https://www.linkedin.com/in/kuprel/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
-            <a href="https://x.com/kuprel" aria-label="X" title="X"><svg aria-hidden="true"><use href="#x"/></svg></a>
-            <a href="https://www.instagram.com/kuprel/" aria-label="Instagram" title="Instagram"><svg aria-hidden="true"><use href="#instagram"/></svg></a>
-            <a href="https://www.youtube.com/@kuprel" aria-label="YouTube" title="YouTube"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
-          </div>
+        <p class="bio">I’m CEO of <a href="https://neurvona.com/">Neurvona</a> and CSO of <a href="https://orchestraos.com/">Orchestra</a>. I earned my PhD at the <a href="https://ai.stanford.edu/">Stanford AI Lab</a>, where I was advised by <a href="https://robots.stanford.edu/students.html">Sebastian Thrun</a> on using AI to outperform dermatologists at detecting skin cancer.</p>
+        <div class="socials" role="group" aria-label="Online profiles">
+          <a href="https://github.com/kuprel" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+          <a href="https://scholar.google.com/citations?user=Vby7JJwAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="#scholar"/></svg></a>
+          <a href="https://www.linkedin.com/in/kuprel/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+          <a href="https://x.com/kuprel" aria-label="X" title="X"><svg aria-hidden="true"><use href="#x"/></svg></a>
+          <a href="https://www.instagram.com/kuprel/" aria-label="Instagram" title="Instagram"><svg aria-hidden="true"><use href="#instagram"/></svg></a>
+          <a href="https://www.youtube.com/@kuprel" aria-label="YouTube" title="YouTube"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
         </div>
       </div>
       <div class="portrait">
@@ -166,8 +158,11 @@
           </a>
           <p class="category">Research <span>2017</span></p>
           <h3>Skin cancer detection</h3>
-          <p>I co-led a <em>Nature</em> cover study in which a neural network matched dermatologists on two skin cancer classification tasks.</p>
-          <div class="links"><a href="https://www.nature.com/articles/nature21056">Read paper</a><a href="https://scholar.google.com/citations?user=Vby7JJwAAAAJ&amp;hl=en" aria-label="20,000+ citations on Google Scholar" title="Google Scholar">20,000+ citations</a></div>
+          <p>I co-led a <em>Nature</em> cover study. Our model outperformed the average dermatologist in tests using images of skin lesions.</p>
+          <div class="links">
+            <a href="https://www.nature.com/articles/nature21056">Read paper</a>
+            <a href="https://scholar.google.com/scholar?cites=7149582305313058480&amp;hl=en" aria-label="21,635 citations on Google Scholar as of December 16, 2026" title="Google Scholar · December 16, 2026"><svg aria-hidden="true"><use href="#scholar"/></svg>21,635 citations</a>
+          </div>
         </article>
         <article>
           <a href="https://www.youtube.com/watch?v=toK1OSLep3s" class="preview video">
@@ -203,7 +198,7 @@
       <h2 id="background-title">Background</h2>
       <div class="story">
         <div class="story-copy">
-          <p id="companies">I founded <a href="https://neurvona.com/">Neurvona</a>, where I’m CEO. We’re building an AI twin that researches people and drafts messages in your voice. I’m also co-founder and CSO of Orchestra. Before that, I co-founded Sage AI Labs and served as CTO.</p>
+          <p id="companies">I founded <a href="https://neurvona.com/">Neurvona</a>, where I’m CEO. We’re building an AI twin that researches people and drafts messages in your voice. I’m also co-founder and CSO of <a href="https://orchestraos.com/">Orchestra</a>. Before that, I co-founded Sage AI Labs and served as CTO.</p>
           <p>I grew up in Michigan and studied electrical engineering in Ann Arbor. At Stanford, I was a teaching assistant for the first <a href="https://cs231n.stanford.edu/2015/">CS231n</a> course with Fei-Fei Li and Andrej Karpathy. As an NDSEG fellow, I trained neural networks to analyze <a href="https://news.stanford.edu/stories/2017/01/artificial-intelligence-used-identify-skin-cancer">skin photographs</a> and signals from the heart.</p>
           <p>For fun, I’m trying to <a href="https://kuprel.github.io/physics-lean/">prove all of physics in Lean</a>.</p>
         </div>
@@ -264,6 +259,7 @@
       </div>
       <ul class="work-list">
         <li data-type="Projects"><a href="https://neurvona.com/">Neurvona<span>AI twin · Founder &amp; CEO</span></a></li>
+        <li data-type="Projects"><a href="https://orchestraos.com/">Orchestra<span>Co-founder &amp; CSO</span></a></li>
         <li data-type="Projects"><a href="https://kuprel.github.io/physics-lean/">Physics in Lean<span>Interactive map of quantum proofs</span></a></li>
         <li data-type="Projects"><a href="https://apps.apple.com/us/developer/brett-kuprel/id1381546575">My apps on the App Store<span>iPhone, Apple Watch &amp; Vision Pro</span></a></li>
         <li data-type="Projects"><a href="https://github.com/kuprel/min-dalle">min(DALL·E)<span>GitHub · 2022</span></a></li>
@@ -272,7 +268,7 @@
         <li data-type="Research"><a href="https://pubmed.ncbi.nlm.nih.gov/30244720/">Automated Classification of Skin Lesions: From Pixels to Practice<span>Journal of Investigative Dermatology · 2018</span></a></li>
         <li data-type="Projects"><a href="https://youtu.be/4_CGRCZS7Po">Glove-controlled robotic arm<span>Video demo · 2017</span></a></li>
         <li data-type="Talks"><a href="https://www.youtube.com/watch?v=toK1OSLep3s">Skin Cancer Image Classification<span>TensorFlow Dev Summit · 2017</span></a></li>
-        <li data-type="Research"><a href="https://www.nature.com/articles/nature21056">Dermatologist-level classification of skin cancer with deep neural networks<span>Nature · 2017</span></a></li>
+        <li data-type="Research"><a href="https://www.nature.com/articles/nature21056">Dermatologist-level classification of skin cancer with deep neural networks<span>Nature · 2017 · 21,635 citations</span></a></li>
         <li data-type="Research"><a href="https://arxiv.org/abs/1612.01074">Skin Cancer Detection and Tracking using Data Synthesis and Deep Learning<span>arXiv · 2016</span></a></li>
       </ul>
     </div>

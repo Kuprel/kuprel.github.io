@@ -28,7 +28,6 @@
   --body: #373b40;
   --muted: #575e66;
   --accent: #000;
-  --action-hover: #2c3238;
   --tint: #f5f7f9;
   --line: #dfe3e7;
   --serif: Newsreader, "Iowan Old Style", Georgia, serif;
@@ -42,7 +41,6 @@
   --body: #dee2e6;
   --muted: #b7c0ca;
   --accent: #fff;
-  --action-hover: #d6e7f5;
   --tint: #1f2327;
   --line: #393e44;
 }
@@ -76,20 +74,6 @@ svg { display: block; height: 1.5rem; width: 1.5rem; fill: currentColor; flex: n
 .wrap { width: min(84%, 69rem); margin-inline: auto }
 .icon-button { width: 2.75rem; height: 2.75rem; border-radius: 50%; display: inline-grid; place-items: center; color: var(--ink) }
 .icon-button:hover { background: var(--tint) }
-.button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: .65rem;
-  font-size: 1rem;
-  font-weight: 580;
-  line-height: 1.25;
-  padding: .875rem 1.45rem;
-  color: var(--paper);
-  background: var(--accent);
-  border-radius: 2rem;
-}
-.button:hover { color: var(--paper); background: var(--action-hover); transform: translateY(-2px); box-shadow: 0 5px 14px #11182030 }
 
 /* The campus skyline runs along the bottom edge of the introduction. */
 .masthead {
@@ -160,10 +144,7 @@ h1 { font-size: clamp(4.5rem, 7.2vw, 6.125rem); font-weight: 500; letter-spacing
 .bio a, .story-copy a { text-decoration-color: color-mix(in srgb, currentColor 45%, transparent) }
 .bio a { white-space: nowrap }
 .bio a:hover, .story-copy a:hover, .links a:hover { text-decoration-color: currentColor }
-.connection, .socials { display: flex; align-items: center }
-.connection { margin-top: 1.8rem; gap: 1.3rem }
-.email { flex: none }
-.socials { gap: .45rem; min-width: 0 }
+.socials { display: flex; align-items: center; gap: .45rem; margin: 1.45rem 0 0 -.55rem }
 .socials a { color: var(--ink); width: 2.65rem; height: 2.75rem; display: grid; place-items: center }
 .socials a:hover { color: var(--accent); transform: translateY(-2px) }
 .socials svg { width: 1.58rem; height: 1.58rem }
@@ -302,7 +283,6 @@ dialog::backdrop { background: #10141875; backdrop-filter: blur(7px) }
   .portrait { width: 78%; margin: 0 0 3rem }
   .bio { font-size: 1.07rem }
   .socials { gap: .2rem }
-  .connection { gap: .8rem }
   .footnote { display: grid; grid-template-columns: auto auto auto; justify-content: space-between; gap: 1.2rem .75rem; font-size: .9rem }
   .footnote span { grid-area: 3 / 1 / 4 / 3 }
   .footnote a:last-child { grid-area: 3 / 3; margin-left: 0 }
@@ -333,9 +313,7 @@ dialog::backdrop { background: #10141875; backdrop-filter: blur(7px) }
   h1 { align-self: end; font-size: clamp(2rem, 10.1vw, 3.85rem); line-height: 1.04 }
   .role { align-self: start; font-size: clamp(1.075rem, 5.3vw, 2rem); margin-top: .3rem }
   .bio { grid-column: 1 / -1; font-size: 1.075rem; line-height: 1.57; margin-top: 1.55rem; max-width: none }
-  .connection { grid-column: 1 / -1; gap: .8rem; margin-top: 1.45rem }
-  .button { padding: .8rem 1.15rem; font-size: .95rem; gap: .5rem }
-  .socials { gap: 0 }
+  .socials { grid-column: 1 / -1; gap: 0; justify-content: space-between; max-width: 21rem; margin: 1.15rem 0 0 -.6rem }
   .socials a { width: 2.7rem }
   .socials svg { width: 1.42rem; height: 1.42rem }
   .socials a:last-child svg { width: 1.6rem; height: 1.6rem }
@@ -367,17 +345,11 @@ dialog::backdrop { background: #10141875; backdrop-filter: blur(7px) }
   .filters { gap: .25rem; justify-content: space-between }
   .filters button { padding: .45rem .7rem; font-size: .9rem }
 }
-@media (max-width: 23rem) {
-  .socials a:last-child { display: none }
-}
 @media (max-width: 24rem) {
   .wrap { width: 90% }
   .topbar nav { gap: .85rem }
   .topbar nav a { font-size: .875rem }
   #theme { margin-left: .1rem }
-  .button { padding-inline: .95rem }
-  .socials a { width: 2.4rem }
-  .connection { gap: .5rem }
   h2 { font-size: 1.9rem }
   .text-button { margin: 0 }
   .text-button svg { display: none }
