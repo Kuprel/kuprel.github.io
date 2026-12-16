@@ -3,7 +3,7 @@ const root = document.documentElement;
 function setTheme(dark) {
   root.dataset.theme = dark ? 'dark' : 'light';
   theme.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-  document.querySelector('meta[name=theme-color]').content = dark ? '#0e1729' : '#ffffff';
+  document.querySelector('meta[name=theme-color]').content = getComputedStyle(root).getPropertyValue('--paper').trim();
 }
 setTheme(root.dataset.theme === 'dark');
 theme.hidden = false;
