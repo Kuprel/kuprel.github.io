@@ -9,24 +9,26 @@
   <meta name="description" content="Brett Kuprel, founder and CEO of Neurvona and co-founder and CSO of Orchestra. Stanford AI Lab PhD, co-lead author of a Nature cover paper, and creator of min(DALL·E).">
   <link rel="canonical" href="https://kuprel.ai/">
   <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Brett Kuprel">
   <meta property="og:title" content="Brett Kuprel — AI Researcher &amp; Founder">
   <meta property="og:description" content="Founder and CEO of Neurvona. Co-founder and CSO of Orchestra. Research, talks and open-source projects from Stanford AI Lab and beyond.">
   <meta property="og:url" content="https://kuprel.ai/">
-  <meta property="og:image" content="https://kuprel.ai/assets/share.jpg?v=sky">
+  <meta property="og:image" content="https://kuprel.ai/assets/share.jpg?v=ink">
   <meta property="og:image:alt" content="Brett Kuprel, AI researcher and founder">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@kuprel">
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css?v=sky">
+  <link rel="icon" href="./assets/favicon.svg?v=ink" type="image/svg+xml">
   <script>
-    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+    const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+    document.documentElement.dataset.theme = systemTheme.matches ? 'dark' : 'light';
   </script>
-  <script defer src="./site.js?v=cardinal"></script>
+  <link rel="stylesheet" href="./style.css?v=ink">
+  <script defer src="./site.js?v=ink"></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -63,6 +65,7 @@
           "https://scholar.google.com/citations?user=Vby7JJwAAAAJ&hl=en",
           "https://x.com/kuprel",
           "https://www.linkedin.com/in/kuprel/",
+          "https://www.instagram.com/kuprel/",
           "https://www.youtube.com/@kuprel",
           "https://orcid.org/0000-0002-5714-3972"
         ]
@@ -87,6 +90,13 @@
     </symbol>
     <symbol id="x" viewBox="0 0 24 24">
       <path d="M18.9 2h3.4l-7.5 8.6 8.8 11.5h-6.9l-5.4-7-6.2 7H1.7l8-9.2L1.2 2h7.1l4.9 6.4zM17.8 20h1.9L7.3 3.9H5.2z"/>
+    </symbol>
+    <symbol id="instagram" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2.2">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="5.75"/>
+        <circle cx="12" cy="12" r="4.6"/>
+      </g>
+      <circle cx="17.75" cy="6.25" r="1.32"/>
     </symbol>
     <symbol id="youtube" viewBox="0 0 24 24">
       <path fill-rule="evenodd" d="M12 3.6c-2.8 0-6.3 0-8.8.5a3 3 0 0 0-2.6 2.4A29.9 29.9 0 0 0 .1 12c0 1.5.1 4 .5 5.5a3.3 3.3 0 0 0 2.6 2.4c2.6.5 6 .5 8.8.5s6.2 0 8.8-.5a3.3 3.3 0 0 0 2.6-2.4c.4-1.5.5-4 .5-5.5s-.1-4-.5-5.5a3.3 3.3 0 0 0-2.6-2.4C18.2 3.6 14.8 3.6 12 3.6ZM9.6 8.4v7.2l6.3-3.6z"/>
@@ -119,7 +129,7 @@
       <div class="intro-copy">
         <h1 id="name">Brett Kuprel</h1>
         <p class="role">AI researcher &amp; founder</p>
-        <p class="bio">I’m CEO of <a href="https://neurvona.com/">Neurvona</a> and CSO of <a href="#companies">Orchestra</a>. I earned my PhD at the <a href="https://ai.stanford.edu/">Stanford AI Lab</a>, where I worked with Sebastian Thrun on detecting skin cancer from photographs.</p>
+        <p class="bio">I’m CEO of <a href="https://neurvona.com/">Neurvona</a> and CSO of <a href="#companies">Orchestra</a>. I earned my PhD at the <a href="https://ai.stanford.edu/">Stanford AI Lab</a>, where I was advised by <a href="https://robots.stanford.edu/students.html">Sebastian Thrun</a> on detecting skin cancer from photographs.</p>
         <div class="connection">
           <a class="button email" href="mailto:kuprel@cs.stanford.edu">
             <svg class="stroke" aria-hidden="true"><use href="#mail"/></svg>Email me
@@ -129,6 +139,7 @@
             <a href="https://scholar.google.com/citations?user=Vby7JJwAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="#scholar"/></svg></a>
             <a href="https://www.linkedin.com/in/kuprel/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
             <a href="https://x.com/kuprel" aria-label="X" title="X"><svg aria-hidden="true"><use href="#x"/></svg></a>
+            <a href="https://www.instagram.com/kuprel/" aria-label="Instagram" title="Instagram"><svg aria-hidden="true"><use href="#instagram"/></svg></a>
             <a href="https://www.youtube.com/@kuprel" aria-label="YouTube" title="YouTube"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
           </div>
         </div>
@@ -194,6 +205,7 @@
         <div class="story-copy">
           <p id="companies">I founded <a href="https://neurvona.com/">Neurvona</a>, where I’m CEO. We’re building an AI twin that researches people and drafts messages in your voice. I’m also co-founder and CSO of Orchestra. Before that, I co-founded Sage AI Labs and served as CTO.</p>
           <p>I grew up in Michigan and studied electrical engineering in Ann Arbor. At Stanford, I was a teaching assistant for the first <a href="https://cs231n.stanford.edu/2015/">CS231n</a> course with Fei-Fei Li and Andrej Karpathy. As an NDSEG fellow, I trained neural networks to analyze <a href="https://news.stanford.edu/stories/2017/01/artificial-intelligence-used-identify-skin-cancer">skin photographs</a> and signals from the heart.</p>
+          <p>For fun, I’m trying to <a href="https://kuprel.github.io/physics-lean/">prove all of physics in Lean</a>.</p>
         </div>
         <div class="degrees">
           <div class="degree">
@@ -232,6 +244,7 @@
         <a href="https://scholar.google.com/citations?user=Vby7JJwAAAAJ&amp;hl=en">Google Scholar</a>
         <a href="https://www.linkedin.com/in/kuprel/">LinkedIn</a>
         <a href="https://x.com/kuprel">X</a>
+        <a href="https://www.instagram.com/kuprel/">Instagram</a>
         <a href="https://www.youtube.com/@kuprel">YouTube</a>
         <a href="#about">Back to top</a>
       </div>
@@ -251,6 +264,7 @@
       </div>
       <ul class="work-list">
         <li data-type="Projects"><a href="https://neurvona.com/">Neurvona<span>AI twin · Founder &amp; CEO</span></a></li>
+        <li data-type="Projects"><a href="https://kuprel.github.io/physics-lean/">Physics in Lean<span>Interactive map of quantum proofs</span></a></li>
         <li data-type="Projects"><a href="https://apps.apple.com/us/developer/brett-kuprel/id1381546575">My apps on the App Store<span>iPhone, Apple Watch &amp; Vision Pro</span></a></li>
         <li data-type="Projects"><a href="https://github.com/kuprel/min-dalle">min(DALL·E)<span>GitHub · 2022</span></a></li>
         <li data-type="Research"><a href="https://purl.stanford.edu/gb534fn0007">Two medical applications of deep neural networks<span>Stanford PhD dissertation · 2021</span></a></li>

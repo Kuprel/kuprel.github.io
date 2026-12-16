@@ -5,12 +5,10 @@ function setTheme(dark) {
   theme.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
   document.querySelector('meta[name=theme-color]').content = getComputedStyle(root).getPropertyValue('--paper').trim();
 }
-setTheme(root.dataset.theme === 'dark');
+setTheme(systemTheme.matches);
 theme.hidden = false;
-theme.addEventListener('click', () => {
-  setTheme(root.dataset.theme !== 'dark');
-  try { localStorage.setItem('theme', root.dataset.theme); } catch {}
-});
+systemTheme.addEventListener('change', event => setTheme(event.matches));
+theme.addEventListener('click', () => setTheme(root.dataset.theme !== 'dark'));
 
 for (const modal of document.querySelectorAll('dialog')) {
   modal.querySelector('.close').addEventListener('click', () => modal.close());
