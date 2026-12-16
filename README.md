@@ -1,6 +1,6 @@
-# [Brett Kuprel](https://kuprel.github.io/)
+# [Brett Kuprel](https://kuprel.ai/)
 
-My research, talks, and open-source projects. The site runs on GitHub Pages with HTML, CSS, and JavaScript. It has no build step.
+My research, talks, and open-source projects. Cloudflare serves [kuprel.ai](https://kuprel.ai/), and GitHub Pages serves [kuprel.github.io](https://kuprel.github.io/). Both use the same HTML, CSS, and JavaScript. There is no build step.
 
 ## Local preview
 
