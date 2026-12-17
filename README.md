@@ -12,4 +12,4 @@ Open `index.html` or run `python3 -m http.server --bind 127.0.0.1 8000` and visi
 - [TensorFlow Dev Summit recording and thumbnail](https://www.youtube.com/watch?v=toK1OSLep3s) by Google for Developers
 - min(DALL·E) samples from my [GitHub repository](https://github.com/kuprel/min-dalle/tree/main/examples) and [Replicate gallery](https://replicate.com/kuprel/min-dalle/examples)
 - Stanford campus illustration generated with OpenAI
-- [Newsreader](assets/fonts/newsreader-LICENSE.txt) and [DM Sans](assets/fonts/dmsans-LICENSE.txt) under the SIL Open Font License
+- [DM Sans](assets/fonts/dmsans-LICENSE.txt) under the SIL Open Font License
